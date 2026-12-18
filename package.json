@@ -13,16 +13,19 @@
     "url": "git+https://github.com/Robot-Inventor/go.roboin.io.git"
   },
   "type": "module",
-  "main": "script/build.ts",
   "scripts": {
     "build": "bun ./src/ts/build.ts",
     "format": "oxfmt --write .",
-    "format:check": "oxfmt --check ."
+    "format:check": "oxfmt --check .",
+    "lint": "knip && oxlint --type-check src"
   },
   "devDependencies": {
+    "@robot-inventor/oxlint-config": "^2.2.2",
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "@types/node": "^26.5.0",
+    "knip": "^6.56.2",
     "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "tsrs": "^7.1.0-rc.5"
   }
 }
