@@ -1,25 +1,28 @@
 {
   "name": "go.roboin.io",
   "version": "1.0.0",
-  "type": "module",
   "description": "",
-  "main": "script/build.ts",
-  "scripts": {
-    "build": "node ./src/ts/build.ts"
+  "homepage": "https://github.com/Robot-Inventor/go.roboin.io#readme",
+  "bugs": {
+    "url": "https://github.com/Robot-Inventor/go.roboin.io/issues"
   },
+  "license": "MIT",
+  "author": "Robot-Inventor",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Robot-Inventor/go.roboin.io.git"
   },
-  "author": "Robot-Inventor",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/Robot-Inventor/go.roboin.io/issues"
+  "type": "module",
+  "main": "script/build.ts",
+  "scripts": {
+    "build": "bun ./src/ts/build.ts",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check ."
   },
-  "homepage": "https://github.com/Robot-Inventor/go.roboin.io#readme",
   "devDependencies": {
     "@robot-inventor/tsconfig-base": "^7.0.0",
     "@types/node": "^26.5.0",
+    "oxfmt": "^0.83.0",
     "tsrs": "^7.1.0-rc.5"
   }
 }
