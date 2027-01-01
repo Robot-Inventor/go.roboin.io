@@ -20,7 +20,7 @@
     "lint": "knip && oxlint --type-check src"
   },
   "devDependencies": {
-    "@robot-inventor/oxlint-config": "^2.2.2",
+    "@robot-inventor/oxlint-config": "^2.2.3",
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "@types/node": "^26.6.12",
     "knip": "^6.56.2",
